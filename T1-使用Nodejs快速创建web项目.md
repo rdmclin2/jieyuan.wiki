@@ -1,4 +1,3 @@
-# 使用Nodejs快速创建web项目
 [Express](http://expressjs.com)是基于[Nodejs](https://nodejs.org)的一个快速web开发框架,它提供了一个`Express application generator`可以帮助我们快速创建应用的骨架。
 使用如下命令安装generator:
 ```
